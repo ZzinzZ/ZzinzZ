@@ -37,8 +37,8 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ZzinzZ&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=e1131b&icon_color=e1131b&text_color=e6e6e6&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZzinzZ&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=e1131b&text_color=e6e6e6&langs_count=8" />
+  <img height="170" src="./profile-summary-card-output/github_dark/3-stats.svg" />
+  <img height="170" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ZzinzZ&hide_border=true&background=0d0d0d&ring=e1131b&fire=e1131b&currStreakLabel=e1131b&sideLabels=e6e6e6&currStreakNum=ffffff&sideNums=ffffff&dates=9a9a9a" />
