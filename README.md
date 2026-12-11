@@ -1,9 +1,5 @@
 <a href="https://nan-solutions.tech"><img width="100%" src="./assets/hero.svg" alt="Nhat Anh Nguyen, from NaN Solutions" /></a>
 
-<img width="100%" src="./assets/manifesto.svg" alt="Not every problem comes with a ready answer. I find the answer inside the idea and turn it into a product." />
-
-<a href="https://nan-solutions.tech/en/#services"><img width="100%" src="./assets/services.svg" alt="Services: Websites, Software & Apps, AI & Automation" /></a>
-
 <img width="100%" src="./assets/work.svg" alt="Selected work" />
 
 <p>

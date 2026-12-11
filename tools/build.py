@@ -432,8 +432,6 @@ def cta():
 def main():
     files = {
         "hero.svg": hero(),
-        "manifesto.svg": manifesto(),
-        "services.svg": services(),
         "work.svg": work_header(),
         "stack.svg": stack_header(),
         "cta.svg": cta(),
