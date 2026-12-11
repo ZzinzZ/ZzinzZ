@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:e1131b&height=200&section=header&text=Nhat%20Anh%20Nguyen&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Founder%20%40%20NaN%20Solutions&descAlignY=58&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:e1131b&height=200&section=header&text=Nhat%20Anh%20Nguyen&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=From%20NaN%20Solutions&descAlignY=58&descSize=18" />
 
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Josefin+Sans&weight=600&size=22&pause=1000&color=E1131B&center=true&vCenter=true&width=560&lines=Full-stack+Developer;Creative+Web+%26+Motion;AI+Tools+%26+Automation;Building+NaN+Solutions" alt="Typing SVG" /></a>
@@ -12,7 +12,7 @@
 
 ### 👋 Về mình
 
-- 🟥 Founder **NaN Solutions**: studio làm web, app và công cụ tự động hoá
+- 🟥 From **NaN Solutions**: studio làm web, app và công cụ tự động hoá
 - 🎨 Thích web sáng tạo: animation mượt, giao diện "wow mà không rối"
 - 🤖 Đang làm: AI agents, tự động hoá nội dung, sàn B2B
 - 📫 Liên hệ hợp tác qua [nan-solutions.tech](https://nan-solutions.tech)
