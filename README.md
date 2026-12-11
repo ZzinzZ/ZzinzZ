@@ -1,40 +1,25 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:e1131b&height=200&section=header&text=Nhat%20Anh%20Nguyen&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=From%20NaN%20Solutions&descAlignY=58&descSize=18" />
+<a href="https://nan-solutions.tech"><img width="100%" src="./assets/hero.svg" alt="Nhat Anh Nguyen, from NaN Solutions" /></a>
 
-<p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Josefin+Sans&weight=600&size=22&pause=1000&color=E1131B&center=true&vCenter=true&width=560&lines=Full-stack+Developer;Creative+Web+%26+Motion;AI+Tools+%26+Automation;Building+NaN+Solutions" alt="Typing SVG" /></a>
+<img width="100%" src="./assets/manifesto.svg" alt="Not every problem comes with a ready answer. I find the answer inside the idea and turn it into a product." />
+
+<a href="https://nan-solutions.tech/en/#services"><img width="100%" src="./assets/services.svg" alt="Services: Websites, Software & Apps, AI & Automation" /></a>
+
+<img width="100%" src="./assets/work.svg" alt="Selected work" />
+
+<p>
+<a href="https://nan-solutions.tech/en/#work"><img width="49.5%" src="./assets/project-moodeat.svg" alt="MoodEat" /></a>
+<a href="https://nan-solutions.tech/en/#work"><img width="49.5%" src="./assets/project-quantvn.svg" alt="QuantVN" /></a>
+<a href="https://nan-solutions.tech/en/#work"><img width="49.5%" src="./assets/project-tgod.svg" alt="TGOD Duel" /></a>
+<a href="https://github.com/ZzinzZ/Wanderlock"><img width="49.5%" src="./assets/project-wanderlock.svg" alt="Wanderlock" /></a>
+<a href="https://github.com/ZzinzZ/foodbridge-demo"><img width="49.5%" src="./assets/project-foodbridge.svg" alt="FoodBridge" /></a>
+<a href="https://nan-solutions.tech"><img width="49.5%" src="./assets/project-nan.svg" alt="NaN Solutions website" /></a>
 </p>
 
-<p align="center">
-  <a href="https://nan-solutions.tech"><img src="https://img.shields.io/badge/Website-nan--solutions.tech-e1131b?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://facebook.com/nan.solutions.2026"><img src="https://img.shields.io/badge/Fanpage-NaN%20Solutions-0d0d0d?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-  <a href="https://nhat-anh-tau.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-e1131b?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-</p>
-
-### 👋 Về mình
-
-- 🟥 From **NaN Solutions**: studio làm web, app và công cụ tự động hoá
-- 🎨 Thích web sáng tạo: animation mượt, giao diện "wow mà không rối"
-- 🤖 Đang làm: AI agents, tự động hoá nội dung, sàn B2B
-- 📫 Liên hệ hợp tác qua [nan-solutions.tech](https://nan-solutions.tech)
-
-### 🛠 Tech stack
+<img width="100%" src="./assets/stack.svg" alt="Stack and numbers" />
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,mongodb,tailwind,flutter,dart,python,figma,vercel,git&perline=7" />
 </p>
-
-### 🚀 Dự án nổi bật
-
-| Dự án | Mô tả | Link |
-|---|---|---|
-| **NaN Solutions** | Website studio, motion và scroll animation | [Live](https://nan-solutions.tech) · [Code](https://github.com/ZzinzZ/nan-solutions-site) |
-| **FoodBridge** | Demo sàn B2B thực phẩm & đồ uống (VN · CN · AU) | [Code](https://github.com/ZzinzZ/foodbridge-demo) |
-| **Wanderlock** | Ứng dụng di động Flutter | [Code](https://github.com/ZzinzZ/Wanderlock) |
-| **2D Game Portfolio** | Portfolio dạng game 2D | [Live](https://2-d-game-portfolio-sigma.vercel.app) · [Code](https://github.com/ZzinzZ/2D-game-portfolio) |
-| **NaSocial** | Mạng xã hội mini: UI, server, realtime socket | [Live](https://na-s-ui.vercel.app) · [Code](https://github.com/ZzinzZ/NaS_UI) |
-| **Nash Todo** | Ứng dụng quản lý công việc | [Live](https://nash-todo.vercel.app) · [Code](https://github.com/ZzinzZ/Nash-todo) |
-
-### 📊 GitHub stats
 
 <p align="center">
   <img height="170" src="./profile-summary-card-output/github_dark/3-stats.svg" />
@@ -51,4 +36,10 @@
   </picture>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:e1131b,100:0d0d0d&height=110&section=footer" />
+<a href="https://nan-solutions.tech/en/#contact"><img width="100%" src="./assets/cta.svg" alt="Have an idea? Let's build it." /></a>
+
+<p align="center">
+  <a href="https://nan-solutions.tech">Website</a> ·
+  <a href="https://facebook.com/nan.solutions.2026">Fanpage</a> ·
+  <a href="https://nhat-anh-tau.vercel.app">Portfolio</a>
+</p>
